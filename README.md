@@ -11,5 +11,5 @@ A compilation of React Native examples for the course DCIT 26 – Application De
 * https://snack.expo.dev/@alexander0_0/portento_lab7
 
 
-## Members (BSCS 3-X)
+## Members (BSCS 3-5)
 * Portento, Alexander C.
